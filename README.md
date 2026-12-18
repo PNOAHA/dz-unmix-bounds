@@ -11,9 +11,10 @@ Earlier Sedimentary Geology drafts used the same repository; see figure-numberin
 map below for both manuscripts.
 
 Archive: Zenodo concept DOI [10.5281/zenodo.20768131](https://doi.org/10.5281/zenodo.20768131)
-(always resolves to the latest published version). This checkout is release **v1.2.3**
-(2026-10-21; KKT-certified solver, recomputed single-axis/calibration outputs, and
-recomputed joint atlas summaries). Earlier version DOIs: v1.2.2
+(always resolves to the latest published version). This checkout is release **v1.3.0**
+(2026-12-18; adds the comparison with the matched-kernel and unsmoothed fits,
+the numerical checks of Proposition 1, and the figure scripts). Earlier version DOIs: v1.2.3
+[10.5281/zenodo.23524996](https://doi.org/10.5281/zenodo.23524996), v1.2.2
 [10.5281/zenodo.23488266](https://doi.org/10.5281/zenodo.23488266), v1.2.1
 [10.5281/zenodo.23475936](https://doi.org/10.5281/zenodo.23475936), v1.2.0
 [10.5281/zenodo.23470807](https://doi.org/10.5281/zenodo.23470807).

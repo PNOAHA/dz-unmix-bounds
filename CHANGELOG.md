@@ -4,6 +4,16 @@ All notable changes to this reproducibility package. Version DOIs are minted by
 Zenodo from the GitHub releases (concept DOI: https://doi.org/10.5281/zenodo.20768131,
 which always resolves to the latest version).
 
+## [1.3.0] - 2026-12-18
+
+Adds the scripts and outputs written after v1.2.3. Nothing of v1.2.3 is changed.
+
+- Added `controls/` (comparison of the estimator with the matched-kernel and unsmoothed fits),
+  `prop_check/` (numerical checks of Proposition 1), `figures_src/`, `figures_revB/` (Figs. 1-8),
+  `tables_src/`, `requirements_controls.txt`, `README_zenodo_release.md` and `SHA256SUMS.txt`.
+- Fig. 1 in `figures_revB/` is the revised schematic of 18 December 2026.
+- Version metadata: 1.3.0, date-released 2026-12-18.
+
 ## [1.2.3] - 2026-10-21
 
 Certified solver and recomputed CompStat outputs (atlas + single-axis/calibration).
